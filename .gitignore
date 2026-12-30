@@ -7,3 +7,5 @@ data/*
 !data/merton_inputs.csv
 !data/.gitkeep
 !data/etf_prices.csv
+!data/master_data.csv
+!data/sample_holdings.xlsx
