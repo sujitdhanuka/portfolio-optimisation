@@ -35,6 +35,8 @@ python scripts/run_backtest.py                             # downloads fresh pri
 
 [portfolio_optimisation_walkthrough](Notebook/portfolio_optimisation_walkthrough.ipynb) goes step by step through correlations, what each method holds and where its risk sits, the efficient frontier, a Black-Litterman view, the backtest and the effect of trading costs. It runs on the included prices.
 
+[CML_portfolio_rebalancing_old](Notebook/CML_portfolio_rebalancing_old.ipynb) is an earlier exploratory notebook that rebalances Indian equity holdings to the maximum Sharpe portfolio using FinQuant. Amounts are placeholders and outputs are cleared. To run it you need your own `data/holdings.xlsx` and `data/master_data.csv`, which git ignores.
+
 ## How it works
 
 | Path | Contents |
