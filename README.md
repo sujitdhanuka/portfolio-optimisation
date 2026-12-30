@@ -26,9 +26,14 @@ Nine ETFs across equities, bonds, gold, property and commodities, January 2009 t
 ```sh
 pip install -r requirements.txt
 pytest
-PYTHONPATH=. python scripts/run_backtest.py               # downloads prices
-PYTHONPATH=. python scripts/run_backtest.py --cost-bps 25
+export PYTHONPATH=.
+python scripts/run_backtest.py --csv data/etf_prices.csv   # reproduces the table above
+python scripts/run_backtest.py                             # downloads fresh prices
 ```
+
+## Notebook
+
+[portfolio_optimisation_walkthrough](Notebook/portfolio_optimisation_walkthrough.ipynb) goes step by step through correlations, what each method holds and where its risk sits, the efficient frontier, a Black-Litterman view, the backtest and the effect of trading costs. It runs on the included prices.
 
 ## How it works
 
